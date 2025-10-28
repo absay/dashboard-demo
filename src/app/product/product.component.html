@@ -1,0 +1,21 @@
+<h1>Products</h1>
+<table [striped]="true" cTable>
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Name</th>
+      <th scope="col">Description</th>
+      <th scope="col">Price</th>
+      <th scope="col">Category</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let product of productList ">
+      <th scope="row">{{product.id}}</th>
+      <td>{{product.title}}</td>
+      <td>{{product.description}}</td>
+      <td>${{product.price}}</td>
+      <td>{{product.category}}</td>
+    </tr>
+  </tbody>
+</table>

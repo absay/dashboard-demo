@@ -1,0 +1,8 @@
+<h2>Login</h2>
+  <form (ngSubmit)="onLogin()">
+    <input type="text" [(ngModel)]="username" placeholder="Username" name="username" />
+    <input type="password" [(ngModel)]="password" placeholder="Password" name="password" />
+    <input type="submit" cButton color="primary" value="Submit" />
+  </form>
+
+<p>This "login" form is only meant to show the implementation of auth tokens and the request interceptor. Please see the console to check the full output after clicking on "Submit".</p>
